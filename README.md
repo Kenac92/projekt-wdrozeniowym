@@ -10,4 +10,4 @@ Tehnologije
 - HTML, CSS, GIT, GITHUB, Javascript
 
 
-Chcesz pomoc? Super! Zobacz zasady doticzace wspolpracy w [CONTRIBUTING.md].(https://kenac92.github.io/projekt-wdrozeniowym/).
+Chcesz pomoc? Super! Zobacz zasady doticzace wspolpracy w [CONTRIBUTING.md].(CONTRIBUTING.md).
